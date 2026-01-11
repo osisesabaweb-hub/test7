@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4e9d31, #d4e66f);
+    color: #fff;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(51,105,30,0.9);
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+}
+
+.top-bar h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    text-align: center;
+    flex: 1;
+}
+
+.logo-left,
+.logo-right {
+    width: 48px;
+}
+
+/* MENU */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(139,195,74,0.95);
+    padding: 10px 0;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.menu a:hover {
+    background: #33691e;
+}
+
+/* CONTENT */
+
+main {
+    padding: 20px;
+}
+
+.sekbid {
+    background: #fff;
+    color: #000;
+    border-left: 6px solid #33691e;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 16px auto;
+    max-width: 900px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #33691e;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #558b2f;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+
+    .top-bar {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .top-bar h1 {
+        font-size: 1.3rem;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .menu a {
+        width: 90%;
+        text-align: center;
+    }
+}
